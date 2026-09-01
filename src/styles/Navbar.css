@@ -1,0 +1,27 @@
+nav {
+    background-color: darkblue;
+    height: 4.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+
+.nav-link {
+    text-decoration: none;
+    color: pink;
+}
+
+.nav-link.active {
+    color: yellow;
+}
